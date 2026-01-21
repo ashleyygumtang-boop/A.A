@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine’s Flower Orders</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff0f5;
+}
+header {
+  background: #d6336c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+.container {
+  padding: 20px;
+}
+.product {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+button {
+  background: #d6336c;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 8px;
+}
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>💐 Valentine’s Flower Orders</h1>
+  <p>Order before Feb 13 • Delivery Feb 14</p>
+</header>
+
+<div class="container">
+
+  <div class="product">
+    <h3>🌹 Red Rose Bouquet</h3>
+    <p>$30 – $60</p>
+  </div>
+
+  <div class="product">
+    <h3>🌸 Mixed Flower Bouquet</h3>
+    <p>$25 – $50</p>
+  </div>
+
+  <h2>Place Your Order</h2>
+
+  <form id="orderForm">
+    <label>Your Name</label>
+    <input type="text" id="name" required>
+
+    <label>Phone Number</label>
+    <input type="tel" id="phone" required>
+
+    <label>Bouquet Choice</label>
+    <select id="bouquet">
+      <option>Red Roses</option>
+      <option>Mixed Flowers</option>
+    </select>
+
+    <label>Delivery Address</label>
+    <textarea id="address"></textarea>
+
+    <label>Card Message</label>
+    <textarea id="message"></textarea>
+
+    <button type="submit">Send Order</button>
+  </form>
+
+</div>
+
+<footer>
+  ❤️ Thank you for choosing us
+</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let text =
+    "Valentine Flower Order%0A" +
+    "Name: " + name.value + "%0A" +
+    "Phone: " + phone.value + "%0A" +
+    "Bouquet: " + bouquet.value + "%0A" +
+    "Address: " + address.value + "%0A" +
+    "Message: " + message.value;
+
+  window.open("https://wa.me/09497096385/09750123943);
+});
+</script>
+
+</body>
+</html>
